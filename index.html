@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scratch Quiz Game</title>
+    <link rel="icon" type="image/jpeg" href="images/happy.jpeg">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="background-overlay"></div>
+
+    <div class="game-container" id="game-container">
+        <div class="quiz-header">
+            <h1>Scratch Challenge</h1>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <p class="question-count" id="question-count">Question 1/5</p>
+        </div>
+
+        <div class="question-box">
+            <h2 id="question-text">Loading question...</h2>
+        </div>
+
+        <div class="options-grid" id="options-container">
+            <!-- Options will be injected here via JS -->
+        </div>
+    </div>
+
+    <!-- Feedback Overlay -->
+    <div class="feedback-overlay" id="feedback-overlay">
+        <div class="feedback-content">
+            <img id="feedback-image" src="" alt="Feedback">
+            <h2 id="feedback-text"></h2>
+        </div>
+    </div>
+
+    <!-- Final Screen -->
+    <div class="final-screen hidden" id="final-screen">
+        <div class="celebration-content">
+            <h1>🎉 Completed! 🎉</h1>
+            <div class="arabic-text">Thank you for participating!</div>
+            <p class="final-score" id="final-score-text">You scored X out of Y</p>
+            <p>You have finished the quiz.</p>
+            <button class="restart-btn" onclick="location.reload()">Play Again</button>
+        </div>
+    </div>
+
+    <!-- Audio Elements -->
+    <audio id="sound-correct" src="https://assets.mixkit.co/active_storage/sfx/2000/2000-preview.mp3"
+        preload="auto"></audio> <!-- Ding sound -->
+    <audio id="sound-wrong" src="https://assets.mixkit.co/active_storage/sfx/2003/2003-preview.mp3"
+        preload="auto"></audio> <!-- Buzzer sound -->
+
+    <script src="script.js"></script>
+</body>
+
+</html>
